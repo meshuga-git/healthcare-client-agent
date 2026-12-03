@@ -80,6 +80,6 @@ flowchart LR
 
 Read [scope matrix](docs/scope-matrix.md), [design-for-compliance](docs/design-for-compliance.md), [case study](docs/case-study.md), and [demo walkthrough](docs/demo-script.md). Live hosting, public repository publication and video recording are not performed. v1.1 remains deferred until all MVP exit gates can be evidenced.
 
-## v2 verification and recovery
+## Verification and Recovery
 
-See [the v2 release report](reports/V2-RELEASE.md) for measured synthetic acceptance, failure injection, recovery guarantees, and deployment limits. Other reports shipped in v1 are historical unless named in that report. This remains a local demonstration, not a deployable clinical system.
+See [the release report](reports/RELEASE.md) for measured synthetic acceptance, failure injection, recovery guarantees, and deployment limits.
