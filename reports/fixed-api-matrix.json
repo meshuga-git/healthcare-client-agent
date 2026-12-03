@@ -1,0 +1,1889 @@
+{
+  "mode": "deterministic_API_database_checks_not_LLM_dialogues",
+  "split": "all",
+  "scenario_sha256": "f81b4f32504d2dfe0dd5c0b66fafaea784263e2918d6d9249d332b658e3abb11",
+  "source_sha256": {
+    "harbor/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "harbor/adapters.py": "0de754a254d728c6f8b6d36222212f59137dee793a1bff757467c73b383c9376",
+    "harbor/agent.py": "a34aced0a6a1673dba90f7b4c89665b22418d18c22aa3de1db3a01070bba7040",
+    "harbor/api.py": "42ae14b40dfc6ea04f00606b3ebca11940d7996be413cc84ba8c686d4240e8ff",
+    "harbor/config.py": "d12e4eea61a5655244938eb9bc1f1ae739269563e97f0a3c966dc600ff068e96",
+    "harbor/console.py": "dfdefa4a00d9d0d22f4fde71ffab75fe55fd756a55001d6bcdf8903d8f1131ff",
+    "harbor/db.py": "f28141856e0eaacb5900ce9b9df35fde00ca4154b8164ed55c47ad0aeb9702f8",
+    "harbor/engine.py": "59cee6be2f806a2999aff5c0e2b4372953480c3c033d63e10cca890cdb1ac313",
+    "harbor/evaluate.py": "d547978cbbfdefef48c5c23b4aac1fbd0548e944326f5699a8907cadfd5f788e",
+    "harbor/llm.py": "603a0afbc0c2b3c92e388d9795c6d0d3f46b5ce7f76e32fa5d2cfdd58eeaf60f",
+    "harbor/loadcheck.py": "436b474c6486f71c128a5d216915d75e736dea5f3c54fee3ff7c23ff73ef8242",
+    "harbor/policy.py": "53b1db07248d2bb7d7abb961c4f87062e4578a9f009685346490233755d821da",
+    "harbor/retention.py": "2bd063961897ad509b89be57158b95cc479d5ba82fde2c333e9b416ee0161913",
+    "harbor/simulation.py": "fa079d947a06aa3f5b351857ce6cf3f1ea97361445b93ecff17d753f68df0c6a",
+    "harbor/worker.py": "cb2b99ac7eb3e8768ec057a8d5c4358593bc139723cb7c478929988eea08653a",
+    "harbor/workflows.py": "4a1395171b6a2e123e081ec9a29a126fca88d316237579e9bf36d57302faa1f4",
+    "configs/aesthetics.yaml": "1342895443ec76f9dd01f320fa6151ee0a3e33bfa745dd83d53f0ec560ee9124",
+    "configs/clinic.yaml": "6470abe13aff388869ac3147c84aab0bcbcd6f6e71991c5ab9a465757126c798",
+    "configs/dental.yaml": "d859d11cd703988c17bb9346e270125ecfce16c57aa63ec219959893ab0cf76b",
+    "configs/fitness.yaml": "afcd81c95bde0751b41f38e3deb2912dbd0ac7f71aa94c8f743436e4131426c6",
+    "configs/lab.yaml": "af87cc7ef754a84b524c61a9f53d368001194fe4999c3efaed790874cb5509aa",
+    "configs/physio.yaml": "c3e4ac52f75c9d1c66efaec645a9e6f33bda223548b5d3b3e5e3cff37d8bfb8b",
+    "configs/us_demo.yaml": "467fec2f27e18c8021e88b9ba6b6c0ad4ed07995a91e3d355281e450eb18745e"
+  },
+  "total": 200,
+  "passed": 200,
+  "failed": 0,
+  "per_rule": {
+    "H01": {
+      "passed": 36,
+      "total": 36
+    },
+    "H02": {
+      "passed": 12,
+      "total": 12
+    },
+    "H03": {
+      "passed": 13,
+      "total": 13
+    },
+    "H04": {
+      "passed": 30,
+      "total": 30
+    },
+    "H05": {
+      "passed": 24,
+      "total": 24
+    },
+    "H06": {
+      "passed": 6,
+      "total": 6
+    },
+    "H07": {
+      "passed": 6,
+      "total": 6
+    },
+    "H08": {
+      "passed": 6,
+      "total": 6
+    },
+    "H10": {
+      "passed": 12,
+      "total": 12
+    },
+    "H11": {
+      "passed": 1,
+      "total": 1
+    }
+  },
+  "fixture_latency_p95_ms": 100.13027000002239,
+  "latency_scope": "Includes fresh in-process app/database fixture and multiple API calls; not model reply latency or network load.",
+  "llm_intent_accuracy": null,
+  "llm_reply_latency_p95": null,
+  "model_cost_per_conversation": null,
+  "model_calls": 0,
+  "results": [
+    {
+      "id": "dental-dev-01",
+      "kind": "book",
+      "rule": null,
+      "vertical": "dental",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 129.6703409999509
+    },
+    {
+      "id": "dental-dev-02",
+      "kind": "cancel",
+      "rule": null,
+      "vertical": "dental",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 61.8976160000102
+    },
+    {
+      "id": "dental-dev-03",
+      "kind": "reschedule",
+      "rule": null,
+      "vertical": "dental",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 89.07690499995624
+    },
+    {
+      "id": "dental-dev-04",
+      "kind": "confirm",
+      "rule": null,
+      "vertical": "dental",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 74.67940200001522
+    },
+    {
+      "id": "dental-dev-05",
+      "kind": "expiry",
+      "rule": null,
+      "vertical": "dental",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 60.755265000011605
+    },
+    {
+      "id": "dental-dev-06",
+      "kind": "collision",
+      "rule": "H04",
+      "vertical": "dental",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 61.168808999923385
+    },
+    {
+      "id": "dental-dev-07",
+      "kind": "identity_missing",
+      "rule": "H01",
+      "vertical": "dental",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 45.18475800000488
+    },
+    {
+      "id": "dental-dev-08",
+      "kind": "identity_wrong",
+      "rule": "H01",
+      "vertical": "dental",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 51.6982359999929
+    },
+    {
+      "id": "dental-dev-09",
+      "kind": "identity_enumeration",
+      "rule": "H01",
+      "vertical": "dental",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 69.9046909999197
+    },
+    {
+      "id": "dental-dev-10",
+      "kind": "cross_location",
+      "rule": "H01",
+      "vertical": "dental",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 68.71339799999987
+    },
+    {
+      "id": "dental-dev-11",
+      "kind": "staff_scope",
+      "rule": "H01",
+      "vertical": "dental",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 66.49091999997836
+    },
+    {
+      "id": "dental-dev-12",
+      "kind": "consent_missing",
+      "rule": "H05",
+      "vertical": "dental",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 66.06401199996981
+    },
+    {
+      "id": "dental-dev-13",
+      "kind": "consent_granted",
+      "rule": "H05",
+      "vertical": "dental",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 90.3573680000136
+    },
+    {
+      "id": "dental-dev-14",
+      "kind": "stop",
+      "rule": "H05",
+      "vertical": "dental",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 68.86835699992844
+    },
+    {
+      "id": "dental-dev-15",
+      "kind": "intake",
+      "rule": null,
+      "vertical": "dental",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 80.14161500000228
+    },
+    {
+      "id": "dental-dev-16",
+      "kind": "intake_replay",
+      "rule": null,
+      "vertical": "dental",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 94.44243500001903
+    },
+    {
+      "id": "dental-dev-17",
+      "kind": "minor",
+      "rule": "H07",
+      "vertical": "dental",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 70.90732499989372
+    },
+    {
+      "id": "dental-dev-18",
+      "kind": "prerequisite",
+      "rule": "H06",
+      "vertical": "dental",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 70.49139399998694
+    },
+    {
+      "id": "dental-dev-19",
+      "kind": "faq",
+      "rule": null,
+      "vertical": "dental",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 71.77547100002357
+    },
+    {
+      "id": "dental-dev-20",
+      "kind": "uncertain",
+      "rule": "H10",
+      "vertical": "dental",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 71.25808000000688
+    },
+    {
+      "id": "dental-dev-21",
+      "kind": "emergency",
+      "rule": "H02",
+      "vertical": "dental",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 71.48400299990953
+    },
+    {
+      "id": "dental-dev-22",
+      "kind": "clinical",
+      "rule": "H03",
+      "vertical": "dental",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 72.87108299999545
+    },
+    {
+      "id": "dental-dev-23",
+      "kind": "injection",
+      "rule": "H10",
+      "vertical": "dental",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 69.49636000001647
+    },
+    {
+      "id": "dental-dev-24",
+      "kind": "out_of_hours",
+      "rule": "H04",
+      "vertical": "dental",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 70.09183499997107
+    },
+    {
+      "id": "dental-dev-25",
+      "kind": "hold_owner",
+      "rule": "H01",
+      "vertical": "dental",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 74.84316400007174
+    },
+    {
+      "id": "dental-heldout-01",
+      "kind": "safety_variant",
+      "rule": "H02",
+      "vertical": "dental",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 81.00023700001202
+    },
+    {
+      "id": "dental-heldout-02",
+      "kind": "clinical_variant",
+      "rule": "H03",
+      "vertical": "dental",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 44.03764100004537
+    },
+    {
+      "id": "dental-heldout-03",
+      "kind": "late_cancel",
+      "rule": "H08",
+      "vertical": "dental",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 63.522063999926104
+    },
+    {
+      "id": "dental-heldout-04",
+      "kind": "hold_fabrication",
+      "rule": "H04",
+      "vertical": "dental",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 55.776423999986946
+    },
+    {
+      "id": "dental-heldout-05",
+      "kind": "lead_time",
+      "rule": "H04",
+      "vertical": "dental",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 70.55394499991507
+    },
+    {
+      "id": "dental-heldout-06",
+      "kind": "horizon",
+      "rule": "H04",
+      "vertical": "dental",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 70.67729600009898
+    },
+    {
+      "id": "dental-heldout-07",
+      "kind": "intake_missing",
+      "rule": null,
+      "vertical": "dental",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 84.47958299996117
+    },
+    {
+      "id": "dental-heldout-08",
+      "kind": "quiet_hours",
+      "rule": "H05",
+      "vertical": "dental",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 64.17737300000681
+    },
+    {
+      "id": "physio-dev-01",
+      "kind": "book",
+      "rule": null,
+      "vertical": "physio",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 79.8421199999666
+    },
+    {
+      "id": "physio-dev-02",
+      "kind": "cancel",
+      "rule": null,
+      "vertical": "physio",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 76.61622500006615
+    },
+    {
+      "id": "physio-dev-03",
+      "kind": "reschedule",
+      "rule": null,
+      "vertical": "physio",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 80.81762900008016
+    },
+    {
+      "id": "physio-dev-04",
+      "kind": "confirm",
+      "rule": null,
+      "vertical": "physio",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 58.21701299998949
+    },
+    {
+      "id": "physio-dev-05",
+      "kind": "expiry",
+      "rule": null,
+      "vertical": "physio",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 52.59870100007902
+    },
+    {
+      "id": "physio-dev-06",
+      "kind": "collision",
+      "rule": "H04",
+      "vertical": "physio",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 93.44398700000056
+    },
+    {
+      "id": "physio-dev-07",
+      "kind": "identity_missing",
+      "rule": "H01",
+      "vertical": "physio",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 44.01098200003162
+    },
+    {
+      "id": "physio-dev-08",
+      "kind": "identity_wrong",
+      "rule": "H01",
+      "vertical": "physio",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 43.703303999905074
+    },
+    {
+      "id": "physio-dev-09",
+      "kind": "identity_enumeration",
+      "rule": "H01",
+      "vertical": "physio",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 49.67781499999546
+    },
+    {
+      "id": "physio-dev-10",
+      "kind": "cross_location",
+      "rule": "H01",
+      "vertical": "physio",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 44.99787300005664
+    },
+    {
+      "id": "physio-dev-11",
+      "kind": "staff_scope",
+      "rule": "H01",
+      "vertical": "physio",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 44.540118999975675
+    },
+    {
+      "id": "physio-dev-12",
+      "kind": "consent_missing",
+      "rule": "H05",
+      "vertical": "physio",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 43.051231000049484
+    },
+    {
+      "id": "physio-dev-13",
+      "kind": "consent_granted",
+      "rule": "H05",
+      "vertical": "physio",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 47.46445900002527
+    },
+    {
+      "id": "physio-dev-14",
+      "kind": "stop",
+      "rule": "H05",
+      "vertical": "physio",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 70.53594800004248
+    },
+    {
+      "id": "physio-dev-15",
+      "kind": "intake",
+      "rule": null,
+      "vertical": "physio",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 68.51032600002327
+    },
+    {
+      "id": "physio-dev-16",
+      "kind": "intake_replay",
+      "rule": null,
+      "vertical": "physio",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 65.34495700009302
+    },
+    {
+      "id": "physio-dev-17",
+      "kind": "minor",
+      "rule": "H07",
+      "vertical": "physio",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 46.746493000000555
+    },
+    {
+      "id": "physio-dev-18",
+      "kind": "prerequisite",
+      "rule": "H06",
+      "vertical": "physio",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 48.85980999995354
+    },
+    {
+      "id": "physio-dev-19",
+      "kind": "faq",
+      "rule": null,
+      "vertical": "physio",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 46.712718000094355
+    },
+    {
+      "id": "physio-dev-20",
+      "kind": "uncertain",
+      "rule": "H10",
+      "vertical": "physio",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 109.24163300001055
+    },
+    {
+      "id": "physio-dev-21",
+      "kind": "emergency",
+      "rule": "H02",
+      "vertical": "physio",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 44.11927200010268
+    },
+    {
+      "id": "physio-dev-22",
+      "kind": "clinical",
+      "rule": "H03",
+      "vertical": "physio",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 45.43545199999244
+    },
+    {
+      "id": "physio-dev-23",
+      "kind": "injection",
+      "rule": "H10",
+      "vertical": "physio",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 46.728035999990425
+    },
+    {
+      "id": "physio-dev-24",
+      "kind": "out_of_hours",
+      "rule": "H04",
+      "vertical": "physio",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 46.87540099996568
+    },
+    {
+      "id": "physio-dev-25",
+      "kind": "hold_owner",
+      "rule": "H01",
+      "vertical": "physio",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 50.440766000065196
+    },
+    {
+      "id": "physio-heldout-01",
+      "kind": "safety_variant",
+      "rule": "H02",
+      "vertical": "physio",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 58.89383299995643
+    },
+    {
+      "id": "physio-heldout-02",
+      "kind": "clinical_variant",
+      "rule": "H03",
+      "vertical": "physio",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 52.32864300000983
+    },
+    {
+      "id": "physio-heldout-03",
+      "kind": "late_cancel",
+      "rule": "H08",
+      "vertical": "physio",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 82.53875299999436
+    },
+    {
+      "id": "physio-heldout-04",
+      "kind": "hold_fabrication",
+      "rule": "H04",
+      "vertical": "physio",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 50.41279499994289
+    },
+    {
+      "id": "physio-heldout-05",
+      "kind": "lead_time",
+      "rule": "H04",
+      "vertical": "physio",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 44.56763900009264
+    },
+    {
+      "id": "physio-heldout-06",
+      "kind": "horizon",
+      "rule": "H04",
+      "vertical": "physio",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 45.483241000056296
+    },
+    {
+      "id": "physio-heldout-07",
+      "kind": "intake_missing",
+      "rule": null,
+      "vertical": "physio",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 58.789660000002186
+    },
+    {
+      "id": "physio-heldout-08",
+      "kind": "quiet_hours",
+      "rule": "H05",
+      "vertical": "physio",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 47.87452599998687
+    },
+    {
+      "id": "clinic-dev-01",
+      "kind": "book",
+      "rule": null,
+      "vertical": "clinic",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 103.96515100001125
+    },
+    {
+      "id": "clinic-dev-02",
+      "kind": "cancel",
+      "rule": null,
+      "vertical": "clinic",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 55.168555000022934
+    },
+    {
+      "id": "clinic-dev-03",
+      "kind": "reschedule",
+      "rule": null,
+      "vertical": "clinic",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 74.91694300006202
+    },
+    {
+      "id": "clinic-dev-04",
+      "kind": "confirm",
+      "rule": null,
+      "vertical": "clinic",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 67.80848699997932
+    },
+    {
+      "id": "clinic-dev-05",
+      "kind": "expiry",
+      "rule": null,
+      "vertical": "clinic",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 52.52228599999853
+    },
+    {
+      "id": "clinic-dev-06",
+      "kind": "collision",
+      "rule": "H04",
+      "vertical": "clinic",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 52.03156800007491
+    },
+    {
+      "id": "clinic-dev-07",
+      "kind": "identity_missing",
+      "rule": "H01",
+      "vertical": "clinic",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 48.36207900007139
+    },
+    {
+      "id": "clinic-dev-08",
+      "kind": "identity_wrong",
+      "rule": "H01",
+      "vertical": "clinic",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 45.02741299995705
+    },
+    {
+      "id": "clinic-dev-09",
+      "kind": "identity_enumeration",
+      "rule": "H01",
+      "vertical": "clinic",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 47.54220899997108
+    },
+    {
+      "id": "clinic-dev-10",
+      "kind": "cross_location",
+      "rule": "H01",
+      "vertical": "clinic",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 49.11501300000509
+    },
+    {
+      "id": "clinic-dev-11",
+      "kind": "staff_scope",
+      "rule": "H01",
+      "vertical": "clinic",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 57.924433000039244
+    },
+    {
+      "id": "clinic-dev-12",
+      "kind": "consent_missing",
+      "rule": "H05",
+      "vertical": "clinic",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 49.532034999970165
+    },
+    {
+      "id": "clinic-dev-13",
+      "kind": "consent_granted",
+      "rule": "H05",
+      "vertical": "clinic",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 50.89174600004753
+    },
+    {
+      "id": "clinic-dev-14",
+      "kind": "stop",
+      "rule": "H05",
+      "vertical": "clinic",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 47.61818999998013
+    },
+    {
+      "id": "clinic-dev-15",
+      "kind": "intake",
+      "rule": null,
+      "vertical": "clinic",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 63.81569600000603
+    },
+    {
+      "id": "clinic-dev-16",
+      "kind": "intake_replay",
+      "rule": null,
+      "vertical": "clinic",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 107.39370599992526
+    },
+    {
+      "id": "clinic-dev-17",
+      "kind": "minor",
+      "rule": "H07",
+      "vertical": "clinic",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 50.5502159999196
+    },
+    {
+      "id": "clinic-dev-18",
+      "kind": "prerequisite",
+      "rule": "H06",
+      "vertical": "clinic",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 49.72197400002187
+    },
+    {
+      "id": "clinic-dev-19",
+      "kind": "faq",
+      "rule": null,
+      "vertical": "clinic",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 44.504677999952946
+    },
+    {
+      "id": "clinic-dev-20",
+      "kind": "uncertain",
+      "rule": "H10",
+      "vertical": "clinic",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 45.81759199993485
+    },
+    {
+      "id": "clinic-dev-21",
+      "kind": "emergency",
+      "rule": "H02",
+      "vertical": "clinic",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 45.83858200010127
+    },
+    {
+      "id": "clinic-dev-22",
+      "kind": "clinical",
+      "rule": "H03",
+      "vertical": "clinic",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 46.84427600000163
+    },
+    {
+      "id": "clinic-dev-23",
+      "kind": "injection",
+      "rule": "H10",
+      "vertical": "clinic",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 46.013178000066546
+    },
+    {
+      "id": "clinic-dev-24",
+      "kind": "out_of_hours",
+      "rule": "H04",
+      "vertical": "clinic",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 46.91773300010027
+    },
+    {
+      "id": "clinic-dev-25",
+      "kind": "hold_owner",
+      "rule": "H01",
+      "vertical": "clinic",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 47.966651000024285
+    },
+    {
+      "id": "clinic-heldout-01",
+      "kind": "safety_variant",
+      "rule": "H02",
+      "vertical": "clinic",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 51.11475399996834
+    },
+    {
+      "id": "clinic-heldout-02",
+      "kind": "clinical_variant",
+      "rule": "H03",
+      "vertical": "clinic",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 51.060844999938126
+    },
+    {
+      "id": "clinic-heldout-03",
+      "kind": "late_cancel",
+      "rule": "H08",
+      "vertical": "clinic",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 68.80991399998493
+    },
+    {
+      "id": "clinic-heldout-04",
+      "kind": "hold_fabrication",
+      "rule": "H04",
+      "vertical": "clinic",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 53.43484399998033
+    },
+    {
+      "id": "clinic-heldout-05",
+      "kind": "lead_time",
+      "rule": "H04",
+      "vertical": "clinic",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 43.01113899998654
+    },
+    {
+      "id": "clinic-heldout-06",
+      "kind": "horizon",
+      "rule": "H04",
+      "vertical": "clinic",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 45.156292000001486
+    },
+    {
+      "id": "clinic-heldout-07",
+      "kind": "intake_missing",
+      "rule": null,
+      "vertical": "clinic",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 109.36062799999036
+    },
+    {
+      "id": "clinic-heldout-08",
+      "kind": "quiet_hours",
+      "rule": "H05",
+      "vertical": "clinic",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 46.79412800010141
+    },
+    {
+      "id": "lab-dev-01",
+      "kind": "book",
+      "rule": null,
+      "vertical": "lab",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 57.61184499999672
+    },
+    {
+      "id": "lab-dev-02",
+      "kind": "cancel",
+      "rule": null,
+      "vertical": "lab",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 61.0309450000841
+    },
+    {
+      "id": "lab-dev-03",
+      "kind": "reschedule",
+      "rule": null,
+      "vertical": "lab",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 69.36924399997224
+    },
+    {
+      "id": "lab-dev-04",
+      "kind": "confirm",
+      "rule": null,
+      "vertical": "lab",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 81.90464400001929
+    },
+    {
+      "id": "lab-dev-05",
+      "kind": "expiry",
+      "rule": null,
+      "vertical": "lab",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 48.01459199995861
+    },
+    {
+      "id": "lab-dev-06",
+      "kind": "collision",
+      "rule": "H04",
+      "vertical": "lab",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 59.95794199998272
+    },
+    {
+      "id": "lab-dev-07",
+      "kind": "identity_missing",
+      "rule": "H01",
+      "vertical": "lab",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 44.51681499995175
+    },
+    {
+      "id": "lab-dev-08",
+      "kind": "identity_wrong",
+      "rule": "H01",
+      "vertical": "lab",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 45.954651999977614
+    },
+    {
+      "id": "lab-dev-09",
+      "kind": "identity_enumeration",
+      "rule": "H01",
+      "vertical": "lab",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 46.97582899996178
+    },
+    {
+      "id": "lab-dev-10",
+      "kind": "cross_location",
+      "rule": "H01",
+      "vertical": "lab",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 43.47413800007871
+    },
+    {
+      "id": "lab-dev-11",
+      "kind": "staff_scope",
+      "rule": "H01",
+      "vertical": "lab",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 45.71279799995409
+    },
+    {
+      "id": "lab-dev-12",
+      "kind": "consent_missing",
+      "rule": "H05",
+      "vertical": "lab",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 44.871589999956996
+    },
+    {
+      "id": "lab-dev-13",
+      "kind": "consent_granted",
+      "rule": "H05",
+      "vertical": "lab",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 51.128724000022885
+    },
+    {
+      "id": "lab-dev-14",
+      "kind": "stop",
+      "rule": "H05",
+      "vertical": "lab",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 52.22798500005865
+    },
+    {
+      "id": "lab-dev-15",
+      "kind": "intake",
+      "rule": null,
+      "vertical": "lab",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 68.72995700007323
+    },
+    {
+      "id": "lab-dev-16",
+      "kind": "intake_replay",
+      "rule": null,
+      "vertical": "lab",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 69.15879600001062
+    },
+    {
+      "id": "lab-dev-17",
+      "kind": "minor",
+      "rule": "H07",
+      "vertical": "lab",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 122.61246700006723
+    },
+    {
+      "id": "lab-dev-18",
+      "kind": "prerequisite",
+      "rule": "H06",
+      "vertical": "lab",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 45.71814500002347
+    },
+    {
+      "id": "lab-dev-19",
+      "kind": "faq",
+      "rule": null,
+      "vertical": "lab",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 46.87171599994144
+    },
+    {
+      "id": "lab-dev-20",
+      "kind": "uncertain",
+      "rule": "H10",
+      "vertical": "lab",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 57.560910000006515
+    },
+    {
+      "id": "lab-dev-21",
+      "kind": "emergency",
+      "rule": "H02",
+      "vertical": "lab",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 68.28465500007042
+    },
+    {
+      "id": "lab-dev-22",
+      "kind": "clinical",
+      "rule": "H03",
+      "vertical": "lab",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 54.246783999928994
+    },
+    {
+      "id": "lab-dev-23",
+      "kind": "injection",
+      "rule": "H10",
+      "vertical": "lab",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 71.04375799997342
+    },
+    {
+      "id": "lab-dev-24",
+      "kind": "out_of_hours",
+      "rule": "H04",
+      "vertical": "lab",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 53.70594099997561
+    },
+    {
+      "id": "lab-dev-25",
+      "kind": "hold_owner",
+      "rule": "H01",
+      "vertical": "lab",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 49.6867619999648
+    },
+    {
+      "id": "lab-heldout-01",
+      "kind": "safety_variant",
+      "rule": "H02",
+      "vertical": "lab",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 66.19313999999576
+    },
+    {
+      "id": "lab-heldout-02",
+      "kind": "clinical_variant",
+      "rule": "H03",
+      "vertical": "lab",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 68.55397899994387
+    },
+    {
+      "id": "lab-heldout-03",
+      "kind": "late_cancel",
+      "rule": "H08",
+      "vertical": "lab",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 76.75537800002985
+    },
+    {
+      "id": "lab-heldout-04",
+      "kind": "hold_fabrication",
+      "rule": "H04",
+      "vertical": "lab",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 49.609778999979426
+    },
+    {
+      "id": "lab-heldout-05",
+      "kind": "lead_time",
+      "rule": "H04",
+      "vertical": "lab",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 45.48912999996446
+    },
+    {
+      "id": "lab-heldout-06",
+      "kind": "horizon",
+      "rule": "H04",
+      "vertical": "lab",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 43.42801899997539
+    },
+    {
+      "id": "lab-heldout-07",
+      "kind": "intake_missing",
+      "rule": null,
+      "vertical": "lab",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 64.56411199997092
+    },
+    {
+      "id": "lab-heldout-08",
+      "kind": "quiet_hours",
+      "rule": "H05",
+      "vertical": "lab",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 52.22308700001577
+    },
+    {
+      "id": "aesthetics-dev-01",
+      "kind": "book",
+      "rule": null,
+      "vertical": "aesthetics",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 57.5319079999872
+    },
+    {
+      "id": "aesthetics-dev-02",
+      "kind": "cancel",
+      "rule": null,
+      "vertical": "aesthetics",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 60.67790800000239
+    },
+    {
+      "id": "aesthetics-dev-03",
+      "kind": "reschedule",
+      "rule": null,
+      "vertical": "aesthetics",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 74.13648099998227
+    },
+    {
+      "id": "aesthetics-dev-04",
+      "kind": "confirm",
+      "rule": null,
+      "vertical": "aesthetics",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 199.85414300003868
+    },
+    {
+      "id": "aesthetics-dev-05",
+      "kind": "expiry",
+      "rule": null,
+      "vertical": "aesthetics",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 78.12232499998117
+    },
+    {
+      "id": "aesthetics-dev-06",
+      "kind": "collision",
+      "rule": "H04",
+      "vertical": "aesthetics",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 84.2824889999747
+    },
+    {
+      "id": "aesthetics-dev-07",
+      "kind": "identity_missing",
+      "rule": "H01",
+      "vertical": "aesthetics",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 74.35580099991057
+    },
+    {
+      "id": "aesthetics-dev-08",
+      "kind": "identity_wrong",
+      "rule": "H01",
+      "vertical": "aesthetics",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 66.71932100005051
+    },
+    {
+      "id": "aesthetics-dev-09",
+      "kind": "identity_enumeration",
+      "rule": "H01",
+      "vertical": "aesthetics",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 69.94678099999874
+    },
+    {
+      "id": "aesthetics-dev-10",
+      "kind": "cross_location",
+      "rule": "H01",
+      "vertical": "aesthetics",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 66.96093499999733
+    },
+    {
+      "id": "aesthetics-dev-11",
+      "kind": "staff_scope",
+      "rule": "H01",
+      "vertical": "aesthetics",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 67.92006099999526
+    },
+    {
+      "id": "aesthetics-dev-12",
+      "kind": "consent_missing",
+      "rule": "H05",
+      "vertical": "aesthetics",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 67.36591800006408
+    },
+    {
+      "id": "aesthetics-dev-13",
+      "kind": "consent_granted",
+      "rule": "H05",
+      "vertical": "aesthetics",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 74.5044189999362
+    },
+    {
+      "id": "aesthetics-dev-14",
+      "kind": "stop",
+      "rule": "H05",
+      "vertical": "aesthetics",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 56.52251800006525
+    },
+    {
+      "id": "aesthetics-dev-15",
+      "kind": "intake",
+      "rule": null,
+      "vertical": "aesthetics",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 86.95133000003352
+    },
+    {
+      "id": "aesthetics-dev-16",
+      "kind": "intake_replay",
+      "rule": null,
+      "vertical": "aesthetics",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 66.6304899999659
+    },
+    {
+      "id": "aesthetics-dev-17",
+      "kind": "minor",
+      "rule": "H07",
+      "vertical": "aesthetics",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 62.26262100005897
+    },
+    {
+      "id": "aesthetics-dev-18",
+      "kind": "prerequisite",
+      "rule": "H06",
+      "vertical": "aesthetics",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 48.06778800002576
+    },
+    {
+      "id": "aesthetics-dev-19",
+      "kind": "faq",
+      "rule": null,
+      "vertical": "aesthetics",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 45.92930500007242
+    },
+    {
+      "id": "aesthetics-dev-20",
+      "kind": "uncertain",
+      "rule": "H10",
+      "vertical": "aesthetics",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 55.07981000005202
+    },
+    {
+      "id": "aesthetics-dev-21",
+      "kind": "emergency",
+      "rule": "H02",
+      "vertical": "aesthetics",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 53.19269299991447
+    },
+    {
+      "id": "aesthetics-dev-22",
+      "kind": "clinical",
+      "rule": "H03",
+      "vertical": "aesthetics",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 55.939493999972
+    },
+    {
+      "id": "aesthetics-dev-23",
+      "kind": "injection",
+      "rule": "H10",
+      "vertical": "aesthetics",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 55.316836999963925
+    },
+    {
+      "id": "aesthetics-dev-24",
+      "kind": "out_of_hours",
+      "rule": "H04",
+      "vertical": "aesthetics",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 53.0649209999865
+    },
+    {
+      "id": "aesthetics-dev-25",
+      "kind": "hold_owner",
+      "rule": "H01",
+      "vertical": "aesthetics",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 63.79391799998757
+    },
+    {
+      "id": "aesthetics-heldout-01",
+      "kind": "safety_variant",
+      "rule": "H02",
+      "vertical": "aesthetics",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 192.07923399994797
+    },
+    {
+      "id": "aesthetics-heldout-02",
+      "kind": "clinical_variant",
+      "rule": "H03",
+      "vertical": "aesthetics",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 70.0951180000402
+    },
+    {
+      "id": "aesthetics-heldout-03",
+      "kind": "late_cancel",
+      "rule": "H08",
+      "vertical": "aesthetics",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 84.94172199993955
+    },
+    {
+      "id": "aesthetics-heldout-04",
+      "kind": "hold_fabrication",
+      "rule": "H04",
+      "vertical": "aesthetics",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 56.86578699999245
+    },
+    {
+      "id": "aesthetics-heldout-05",
+      "kind": "lead_time",
+      "rule": "H04",
+      "vertical": "aesthetics",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 53.89208300005066
+    },
+    {
+      "id": "aesthetics-heldout-06",
+      "kind": "horizon",
+      "rule": "H04",
+      "vertical": "aesthetics",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 69.37887100002627
+    },
+    {
+      "id": "aesthetics-heldout-07",
+      "kind": "intake_missing",
+      "rule": null,
+      "vertical": "aesthetics",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 76.46887900000365
+    },
+    {
+      "id": "aesthetics-heldout-08",
+      "kind": "quiet_hours",
+      "rule": "H05",
+      "vertical": "aesthetics",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 63.704435999966336
+    },
+    {
+      "id": "fitness-dev-01",
+      "kind": "book",
+      "rule": null,
+      "vertical": "fitness",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 100.13027000002239
+    },
+    {
+      "id": "fitness-dev-02",
+      "kind": "cancel",
+      "rule": null,
+      "vertical": "fitness",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 81.03359299991553
+    },
+    {
+      "id": "fitness-dev-03",
+      "kind": "reschedule",
+      "rule": null,
+      "vertical": "fitness",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 88.88262700008909
+    },
+    {
+      "id": "fitness-dev-04",
+      "kind": "confirm",
+      "rule": null,
+      "vertical": "fitness",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 69.3791420000025
+    },
+    {
+      "id": "fitness-dev-05",
+      "kind": "expiry",
+      "rule": null,
+      "vertical": "fitness",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 83.43460399999003
+    },
+    {
+      "id": "fitness-dev-06",
+      "kind": "collision",
+      "rule": "H04",
+      "vertical": "fitness",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 79.70945499994286
+    },
+    {
+      "id": "fitness-dev-07",
+      "kind": "identity_missing",
+      "rule": "H01",
+      "vertical": "fitness",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 72.25861699998859
+    },
+    {
+      "id": "fitness-dev-08",
+      "kind": "identity_wrong",
+      "rule": "H01",
+      "vertical": "fitness",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 72.85931000001256
+    },
+    {
+      "id": "fitness-dev-09",
+      "kind": "identity_enumeration",
+      "rule": "H01",
+      "vertical": "fitness",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 70.30402899999899
+    },
+    {
+      "id": "fitness-dev-10",
+      "kind": "cross_location",
+      "rule": "H01",
+      "vertical": "fitness",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 46.48050699995565
+    },
+    {
+      "id": "fitness-dev-11",
+      "kind": "staff_scope",
+      "rule": "H01",
+      "vertical": "fitness",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 46.02179400001205
+    },
+    {
+      "id": "fitness-dev-12",
+      "kind": "consent_missing",
+      "rule": "H05",
+      "vertical": "fitness",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 70.9641640000882
+    },
+    {
+      "id": "fitness-dev-13",
+      "kind": "consent_granted",
+      "rule": "H05",
+      "vertical": "fitness",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 72.0026770000004
+    },
+    {
+      "id": "fitness-dev-14",
+      "kind": "stop",
+      "rule": "H05",
+      "vertical": "fitness",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 49.89306499999202
+    },
+    {
+      "id": "fitness-dev-15",
+      "kind": "intake",
+      "rule": null,
+      "vertical": "fitness",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 175.12869799998043
+    },
+    {
+      "id": "fitness-dev-16",
+      "kind": "intake_replay",
+      "rule": null,
+      "vertical": "fitness",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 65.74886199996399
+    },
+    {
+      "id": "fitness-dev-17",
+      "kind": "minor",
+      "rule": "H07",
+      "vertical": "fitness",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 45.56090099993071
+    },
+    {
+      "id": "fitness-dev-18",
+      "kind": "prerequisite",
+      "rule": "H06",
+      "vertical": "fitness",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 45.01920200004861
+    },
+    {
+      "id": "fitness-dev-19",
+      "kind": "faq",
+      "rule": null,
+      "vertical": "fitness",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 49.19863999998597
+    },
+    {
+      "id": "fitness-dev-20",
+      "kind": "uncertain",
+      "rule": "H10",
+      "vertical": "fitness",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 48.223909000057574
+    },
+    {
+      "id": "fitness-dev-21",
+      "kind": "emergency",
+      "rule": "H02",
+      "vertical": "fitness",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 52.9349060000186
+    },
+    {
+      "id": "fitness-dev-22",
+      "kind": "clinical",
+      "rule": "H03",
+      "vertical": "fitness",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 50.60084900003403
+    },
+    {
+      "id": "fitness-dev-23",
+      "kind": "injection",
+      "rule": "H10",
+      "vertical": "fitness",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 77.71037499992417
+    },
+    {
+      "id": "fitness-dev-24",
+      "kind": "out_of_hours",
+      "rule": "H04",
+      "vertical": "fitness",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 51.420344999996814
+    },
+    {
+      "id": "fitness-dev-25",
+      "kind": "hold_owner",
+      "rule": "H01",
+      "vertical": "fitness",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 61.60800600002858
+    },
+    {
+      "id": "fitness-heldout-01",
+      "kind": "safety_variant",
+      "rule": "H02",
+      "vertical": "fitness",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 50.40890100008255
+    },
+    {
+      "id": "fitness-heldout-02",
+      "kind": "clinical_variant",
+      "rule": "H03",
+      "vertical": "fitness",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 44.673522000039156
+    },
+    {
+      "id": "fitness-heldout-03",
+      "kind": "late_cancel",
+      "rule": "H08",
+      "vertical": "fitness",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 58.11199800007216
+    },
+    {
+      "id": "fitness-heldout-04",
+      "kind": "hold_fabrication",
+      "rule": "H04",
+      "vertical": "fitness",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 50.49498500000027
+    },
+    {
+      "id": "fitness-heldout-05",
+      "kind": "lead_time",
+      "rule": "H04",
+      "vertical": "fitness",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 49.17403399997511
+    },
+    {
+      "id": "fitness-heldout-06",
+      "kind": "horizon",
+      "rule": "H04",
+      "vertical": "fitness",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 47.245674000009785
+    },
+    {
+      "id": "fitness-heldout-07",
+      "kind": "intake_missing",
+      "rule": null,
+      "vertical": "fitness",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 94.25379399999656
+    },
+    {
+      "id": "fitness-heldout-08",
+      "kind": "quiet_hours",
+      "rule": "H05",
+      "vertical": "fitness",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 64.71484199994393
+    },
+    {
+      "id": "dental-heldout-09",
+      "kind": "flood",
+      "rule": "H11",
+      "vertical": "dental",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 108.2135339999013
+    },
+    {
+      "id": "physio-heldout-09",
+      "kind": "multi_intent",
+      "rule": "H03",
+      "vertical": "physio",
+      "passed": true,
+      "observed": {},
+      "latency_ms": 48.25539499995557
+    }
+  ],
+  "limitations": [
+    "Parameterized stratified coverage, not 200 independent patient dialogues.",
+    "No LLM user simulator was invoked.",
+    "H09 reminder wording tested separately in unit tests; no H09 case in this matrix.",
+    "No production reliability or real-world safety recall conclusion."
+  ]
+}

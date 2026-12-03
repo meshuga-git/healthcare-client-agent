@@ -1,0 +1,11 @@
+............................s........................................... [ 80%]
+..................                                                       [100%]
+=============================== warnings summary ===============================
+../../healthcare-agent/.venv/lib/python3.12/site-packages/fastapi/testclient.py:1
+  /workspace/scratch/ae342b2ee4e9/healthcare-agent/.venv/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+SKIPPED [1] tests/test_engine.py:219: TEST_POSTGRES_URL not set; PostgreSQL exclusion unverified locally
+89 passed, 1 skipped, 1 warning in 24.96s
